@@ -95,26 +95,3 @@ body, html {
         left: 20%; /* End at 20% of the screen */
     }
 }
-
-/* Hidden π symbol */
-#pi-symbol {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    font-size: 12px;
-    color: rgba(255, 255, 255, 0.8);
-    text-decoration: none;
-    z-index: 10;
-    opacity: 0;
-    transition: opacity 0.5s ease-in;
-    cursor: pointer;
-}
-
-#pi-symbol.visible {
-    opacity: 1;
-}
-
-#pi-symbol:hover {
-    color: #fff;
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
-}
