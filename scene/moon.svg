@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 400 400">
+<radialGradient id="halo" cx="100" cy="100" r="200" gradientUnits="userSpaceOnUse"><stop offset="0.44" stop-color="#ff9628" stop-opacity="0.42"/><stop offset="0.54" stop-color="#ff9628" stop-opacity="0.18"/><stop offset="0.68" stop-color="#ff9628" stop-opacity="0.05"/><stop offset="0.82" stop-color="#ff9628" stop-opacity="0"/></radialGradient><circle cx="100" cy="100" r="200" fill="url(#halo)"/>
 <path fill="#ffb53d" d="M195.8 100.2L194.2 123.4L185.5 145.1L172.3 164.3L155 180L134.2 190.8L111.5 196.1L88.1 196.1L65.9 189.3L45 179.3L28.4 163.2L15.8 144L6.9 122.7L4.7 99.8L6.3 76.7L15 55.2L28.6 36.5L45.3 20.5L65.9 9.7L88.7 5.6L111.7 5.5L133.9 11.1L154.2 21.8L172.3 36.2L185.3 55.4L193.9 77Z"/>
 <clipPath id="face"><circle cx="100" cy="100" r="93"/></clipPath><g clip-path="url(#face)">
 <path fill="#ffc964" d="M100 3L55 15 22 45 5 90 12 128 24 96 35 62 62 34 96 20 138 16Z"/>
